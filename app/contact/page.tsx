@@ -13,7 +13,7 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Address",
-    content: "A Block, Meerut Industrial Area",
+    content: "314 A Block, Saket, New Delhi",
   },
   {
     icon: Phone,
