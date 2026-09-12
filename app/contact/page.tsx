@@ -18,7 +18,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Phone",
-    content: "+91 7668647520",
+    content: "9560958936",
   },
   {
     icon: Mail,
@@ -215,7 +215,7 @@ export default function ContactPage() {
                 <div className="rounded-2xl border border-teal/20 bg-teal/5 p-6">
                   <h3 className="font-semibold text-ink">Need a faster response?</h3>
                   <p className="mt-2 text-sm text-muted-foreground">
-                    For urgent inquiries, call us directly at +91 7668647520. Our team is 
+                    For urgent inquiries, call us directly at 9560958936. Our team is 
                     available Monday through Friday, 8:00 AM to 6:00 PM EST.
                   </p>
                 </div>
