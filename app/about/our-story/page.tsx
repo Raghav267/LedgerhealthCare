@@ -73,7 +73,7 @@ export default function OurStoryPage() {
             <div className="grid gap-16 lg:grid-cols-2 lg:gap-24">
               <div>
                 <h2 className="font-serif text-3xl font-semibold text-ink md:text-4xl">
-                  Building the future of healthcare finance with a focus on people, process, and technology added by Harsh.
+                  Building the future of healthcare finance with a focus on people, process, and technology added by Harsh Raghav.
                 </h2>
                 <div className="mt-6 space-y-4 text-muted-foreground leading-relaxed">
                   <p>
